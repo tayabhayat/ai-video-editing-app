@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "id": "iman-oubou-style",
+  "name": "Iman Oubou Signature",
+  "version": "1.0.0",
+  "format": {
+    "aspectRatio": "9:16",
+    "defaultCanvas": { "width": 1080, "height": 1920, "fps": 30 },
+    "uhdCanvas": { "width": 2160, "height": 3840, "fps": 30 },
+    "colorSpace": "bt709",
+    "pixelFormat": "yuv420p"
+  },
+  "palette": {
+    "brand": {
+      "forest": "#244B39",
+      "forestLight": "#325342",
+      "forestDark": "#182921",
+      "coral": "#CE6E5A",
+      "coralSoft": "#E07A62",
+      "heroYellow": "#FBF34D",
+      "heroYellowBright": "#FEFF7A",
+      "goldCta": "#F8E838",
+      "goldCtaGlow": "rgba(251, 243, 77, 0.55)"
+    },
+    "surfaces": {
+      "pureWhite": "#FFFFFF",
+      "warmPaper": "#F5F1EE",
+      "claudeCream": "#F7F6F4",
+      "offWhiteCanvas": "#E7E7E7",
+      "coolUiCanvas": "#F2F4F8",
+      "pureBlack": "#000000",
+      "darkTextured": "#0B0B0C"
+    },
+    "text": {
+      "primaryDark": "#111315",
+      "mutedSlate": "#475467",
+      "primaryWhite": "#FFFFFF",
+      "subtleGrey": "#838383"
+    },
+    "pills": {
+      "black": { "bg": "#000000", "text": "#FFFFFF", "border": "none" },
+      "blackOutlined": { "bg": "#0D0E10", "text": "#FFFFFF", "border": "1.5px solid rgba(255,255,255,0.65)" },
+      "white": { "bg": "#FFFFFF", "text": "#111315", "border": "none" },
+      "slate": { "bg": "#838383", "text": "#FFFFFF", "border": "none" },
+      "forest": { "bg": "#244B39", "text": "#FFFFFF", "border": "none" },
+      "coral": { "bg": "#CE6E5A", "text": "#FFFFFF", "border": "none" },
+      "gradientWarm": { "from": "#244B39", "to": "#B96D4B", "text": "#FFFFFF" }
+    },
+    "featureLayers": [
+      { "index": 1, "name": "Amber", "badge": "#E1A128", "fill": "#FEFBE8", "border": "#F2C94C", "glow": "rgba(225, 161, 40, 0.28)" },
+      { "index": 2, "name": "Blue", "badge": "#1679E3", "fill": "#ECF5FF", "border": "#5BA4F5", "glow": "rgba(22, 121, 227, 0.28)" },
+      { "index": 3, "name": "Purple", "badge": "#983DF3", "fill": "#F4ECFF", "border": "#A55DF7", "glow": "rgba(152, 61, 243, 0.28)" },
+      { "index": 4, "name": "Green", "badge": "#1BB962", "fill": "#ECFFF2", "border": "#4CE08A", "glow": "rgba(27, 185, 98, 0.28)" }
+    ],
+    "gradients": {
+      "bottomVignette": "linear-gradient(to bottom, rgba(0,0,0,0) 68%, rgba(0,0,0,0.48) 82%, rgba(0,0,0,0.88) 94%, rgba(0,0,0,0.97) 100%)",
+      "watercolorIndigo": "#010052",
+      "watercolorPink": "#F0AFCB",
+      "radialWhiteCenter": "radial-gradient(circle at 50% 48%, #FFFFFF 35%, #D2D4D8 100%)",
+      "radialForest": "radial-gradient(circle at 50% 50%, #325342 0%, #244B39 60%, #182921 100%)"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "sans": { "family": "Plus Jakarta Sans", "googleFont": "@remotion/google-fonts/PlusJakartaSans", "fallback": "Inter, Helvetica Neue, sans-serif" },
+      "serif": { "family": "Playfair Display", "googleFont": "@remotion/google-fonts/PlayfairDisplay", "fallback": "Georgia, serif" },
+      "condensed": { "family": "Oswald", "googleFont": "@remotion/google-fonts/Oswald", "fallback": "Anton, Impact, sans-serif" }
+    },
+    "scale1080x1920": {
+      "hookBanner": { "fontSize": 52, "fontWeight": 800, "lineHeight": 1.12, "letterSpacing": "-0.02em", "transform": "uppercase" },
+      "captionSetup": { "fontSize": 42, "fontWeight": 700, "lineHeight": 1.18, "letterSpacing": "-0.02em" },
+      "captionHeroSerif": { "fontSize": 96, "fontWeight": 700, "lineHeight": 0.96, "letterSpacing": "-0.03em" },
+      "captionPill": { "fontSize": 36, "fontWeight": 700, "lineHeight": 1.1, "letterSpacing": "-0.02em" },
+      "kineticWord": { "fontSize": 64, "fontWeight": 700, "lineHeight": 1.05, "letterSpacing": "-0.03em" },
+      "condensedImpact": { "fontSize": 132, "fontWeight": 700, "lineHeight": 0.92, "letterSpacing": "-0.01em", "transform": "uppercase" },
+      "ctaLead": { "fontSize": 46, "fontWeight": 600, "letterSpacing": "-0.02em" },
+      "ctaHero": { "fontSize": 116, "fontWeight": 800, "letterSpacing": "-0.01em", "transform": "uppercase" },
+      "cardTitle": { "fontSize": 36, "fontWeight": 700, "lineHeight": 1.15 },
+      "cardSubtitle": { "fontSize": 24, "fontWeight": 500, "lineHeight": 1.25 }
+    }
+  },
+  "safeZones1080x1920": {
+    "instagramUiTopPx": 210,
+    "instagramUiBottomPx": 380,
+    "instagramUiRightPx": 140,
+    "hookBannerZone": { "x": 40, "y": 1300, "width": 1000, "height": 170 },
+    "talkingHeadCaptionAnchor": { "centerX": 540, "centerY": 1240, "maxWidth": 880 },
+    "uiCardCanvasZone": { "x": 70, "y": 480, "width": 940, "height": 760 },
+    "uiCardPillCaptionY": 1310,
+    "topCenteredPillCaptionY": 380
+  },
+  "cardsAndShapes": {
+    "hookWhiteBanner": { "radius": 24, "paddingX": 36, "paddingY": 24, "bg": "#FFFFFF", "text": "#000000" },
+    "hookBlackRibbon": { "radius": 0, "paddingX": 28, "paddingY": 22, "bg": "#000000", "text": "#FFFFFF" },
+    "uiCard": { "radius": 24, "border": "1px solid #E5E7EB", "shadow": "0 20px 60px rgba(17, 19, 21, 0.14)" },
+    "featureLayerPill": { "cardRadius": 44, "badgeRadius": 20, "borderWidth": 3, "gapPx": 14 },
+    "brollGridTile": { "radius": 26, "gutterPx": 18, "columns": 2, "rows": 3 },
+    "captionPill": { "radius": 18, "paddingX": 26, "paddingY": 12 },
+    "presenterSplitCard": { "radius": 40, "topY": 900, "height": 1020 },
+    "presenterCircularPip": { "diameter": 320, "ringRadii": [240, 340], "ringStroke": 2 }
+  },
+  "motion": {
+    "springs": {
+      "cardPop": { "damping": 18, "stiffness": 240, "mass": 0.7 },
+      "captionSnap": { "damping": 22, "stiffness": 340, "mass": 0.5 },
+      "heroBounce": { "damping": 15, "stiffness": 220, "mass": 0.8 },
+      "uiZoom": { "damping": 26, "stiffness": 140, "mass": 1.0 }
+    },
+    "timingFramesAt30fps": {
+      "wordHighlightEntrance": 4,
+      "cardEntrance": 9,
+      "kineticIntercutMin": 12,
+      "kineticIntercutMax": 24,
+      "punchInZoomDuration": 5,
+      "punchInScale": 1.14,
+      "brollMontageCutInterval": 15
+    },
+    "easing": {
+      "uiPushIn": [0.22, 1, 0.36, 1],
+      "cameraDrift": "linear"
+    }
+  },
+  "audio": {
+    "targetLufs": -14.1,
+    "maxTruePeakDbtp": -1.0,
+    "targetLraLu": 2.5,
+    "maxSilenceGapMs": 80,
+    "cutFadeMs": 30,
+    "sfxLevelDbRelativeToSpeech": -18,
+    "sfxCues": ["whoosh_transition", "pop_pill", "click_ui", "riser_cta"]
+  }
+}
+

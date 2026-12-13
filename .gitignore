@@ -1,0 +1,66 @@
+# Media, subtitles, and packaged archives
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.srt
+*.vtt
+*.zip
+
+# Personal test footage, references, and rendered job outputs
+edit/
+/references/
+/Imanoubou/references/
+renders/
+outputs/
+output/
+uploads/
+jobs/
+sources/
+TestingImanStyleEditing/
+recording-from-*/
+_tmp_*/
+verify/
+transcripts/
+animations/
+clips_graded/
+clips_preview/
+downloads/
+
+# Dependencies, virtual environments, and build caches
+node_modules/
+.venv/
+venv/
+env/
+dist/
+build/
+.cache/
+__pycache__/
+*.py[cod]
+*$py.class
+.remotion/
+.npm/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables, credentials, and logs
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
